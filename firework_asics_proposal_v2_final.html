@@ -1,0 +1,297 @@
+
+<style>
+  .dk{font-family:var(--font-sans);max-width:860px;margin:0 auto}
+  .sl{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);margin-bottom:1.5rem;padding:2rem 2.5rem}
+  .sn{font-size:11px;color:var(--color-text-tertiary);letter-spacing:.06em;margin-bottom:.5rem}
+  .tg{display:inline-block;font-size:12px;font-weight:500;padding:3px 10px;border-radius:99px;margin-bottom:1rem}
+  .tb{background:#E6F1FB;color:#0C447C}
+  .tt{background:#E1F5EE;color:#085041}
+  .ta{background:#FAEEDA;color:#633806}
+  .tc{background:#FAECE7;color:#712B13}
+  .tp{background:#EEEDFE;color:#3C3489}
+  h2.ht{font-size:20px;font-weight:500;color:var(--color-text-primary);margin:0 0 .25rem}
+  p.sb{font-size:14px;color:var(--color-text-secondary);margin:0 0 1.5rem;line-height:1.6}
+  .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+  .g3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:12px}
+  .cd{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:1rem 1.1rem}
+  .cb{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:1rem 1.1rem}
+  .cl{font-size:12px;color:var(--color-text-secondary);margin:0 0 4px}
+  .cv{font-size:16px;font-weight:500;color:var(--color-text-primary);margin:0 0 4px;line-height:1.4}
+  .cx{font-size:12px;color:var(--color-text-secondary);margin:0;line-height:1.5}
+  hr.dv{border:none;border-top:0.5px solid var(--color-border-tertiary);margin:1.25rem 0}
+  .st{display:flex;gap:12px;margin-bottom:1rem;align-items:flex-start}
+  .nb{min-width:28px;height:28px;border-radius:50%;background:#E6F1FB;color:#0C447C;font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .nt{min-width:28px;height:28px;border-radius:50%;background:#E1F5EE;color:#085041;font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .na{min-width:28px;height:28px;border-radius:50%;background:#FAEEDA;color:#633806;font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .np{min-width:28px;height:28px;border-radius:50%;background:#EEEDFE;color:#3C3489;font-size:13px;font-weight:500;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .bdy{flex:1}
+  .bt{font-size:14px;font-weight:500;color:var(--color-text-primary);margin:0 0 2px}
+  .bd{font-size:13px;color:var(--color-text-secondary);margin:0;line-height:1.5}
+  .hl-t{background:#E1F5EE;border-radius:var(--border-radius-md);padding:1rem 1.1rem;margin-bottom:.75rem}
+  .hl-tt{font-size:13px;font-weight:500;color:#085041;margin:0 0 4px}
+  .hl-td{font-size:13px;color:#0F6E56;margin:0;line-height:1.5}
+  .hl-p{background:#EEEDFE;border-radius:var(--border-radius-md);padding:1rem 1.1rem;margin-bottom:.75rem}
+  .hl-pt{font-size:13px;font-weight:500;color:#3C3489;margin:0 0 4px}
+  .hl-pd{font-size:13px;color:#534AB7;margin:0;line-height:1.5}
+  .hl-a{background:#FAEEDA;border-radius:var(--border-radius-md);padding:1rem 1.1rem;margin-bottom:.75rem}
+  .hl-at{font-size:13px;font-weight:500;color:#633806;margin:0 0 4px}
+  .hl-ad{font-size:13px;color:#854F0B;margin:0;line-height:1.5}
+  .hl-c{background:#FAECE7;border-radius:var(--border-radius-md);padding:1rem 1.1rem;margin-bottom:.75rem}
+  .hl-ct{font-size:13px;font-weight:500;color:#712B13;margin:0 0 4px}
+  .hl-cd{font-size:13px;color:#993C1D;margin:0;line-height:1.5}
+  .qt{border-left:3px solid #1D9E75;padding:.6rem .9rem;background:var(--color-background-secondary);border-radius:0 var(--border-radius-md) var(--border-radius-md) 0;margin:.75rem 0}
+  .qt p{font-size:13px;color:var(--color-text-primary);margin:0;line-height:1.6;font-style:italic}
+  .qt small{font-size:11px;color:var(--color-text-secondary);margin:.3rem 0 0;display:block;font-style:normal}
+  .ph-row{display:flex;gap:0;margin:1rem 0}
+  .ph-box{flex:1;padding:.9rem 1rem;border:0.5px solid var(--color-border-tertiary);font-size:13px}
+  .ph-box:first-child{border-radius:var(--border-radius-md) 0 0 var(--border-radius-md)}
+  .ph-box:last-child{border-radius:0 var(--border-radius-md) var(--border-radius-md) 0;border-left:none}
+  .ph-box:not(:first-child):not(:last-child){border-left:none}
+  .ph-label{font-size:11px;font-weight:500;letter-spacing:.05em;margin:0 0 4px}
+  .ph-title{font-size:14px;font-weight:500;color:var(--color-text-primary);margin:0 0 4px}
+  .ph-desc{font-size:12px;color:var(--color-text-secondary);margin:0;line-height:1.4}
+  .acc{border-left:3px solid #378ADD;padding:.5rem .75rem;background:var(--color-background-secondary);border-radius:0;margin:.5rem 0}
+  .acc p{font-size:13px;color:var(--color-text-primary);margin:0;line-height:1.5}
+  .dr{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:0.5px solid var(--color-border-tertiary);font-size:13px}
+  .dr:last-child{border-bottom:none}
+  .di{flex:2;color:var(--color-text-secondary);line-height:1.4}
+  .da{color:var(--color-text-tertiary);flex-shrink:0;font-size:15px}
+  .df{flex:3;color:var(--color-text-primary);font-weight:500;line-height:1.4}
+</style>
+
+<div class="dk">
+
+  <!-- 01 本日の論点整理 -->
+  <div class="sl">
+    <div class="sn">01 / 06</div>
+    <div class="tg tp">4/1 MTGから見えたこと</div>
+    <h2 class="ht">三上氏が語った3つの本音</h2>
+    <p class="sb">文字起こしを読み込んで判明した、三上氏の意思決定を左右する核心的な関心事</p>
+
+    <div class="st">
+      <div class="np">1</div>
+      <div class="bdy">
+        <p class="bt">カルテ・ゼタの失敗体験がある — 「また同じになる」という懸念</p>
+        <p class="bd">「カルテは社内全体に展開するまでは行ったが、複雑な施策のクイック対応が困難でポップアップだけに縮退、結局やめた。ゼタも同様でベンダーから活用事案・他社事例の提案がなく効果発揮できなかった」（三上氏 00:53〜）</p>
+      </div>
+    </div>
+    <div class="st">
+      <div class="np">2</div>
+      <div class="bdy">
+        <p class="bt">比較コンテンツへの強い需要 — 「NIMBUSとCUMULUSの違いをパッと見せたい」</p>
+        <p class="bd">「他社（On・Hoka）はサイト内で商品を横並び比較できる。アシックスもそれがしたい。特に新モデルが少ない閑散期（4〜6月、11〜12月）に売上が落ちる時期に顧客の商品理解を深めたい」（三上氏 00:55〜）</p>
+      </div>
+    </div>
+    <div class="st">
+      <div class="np">3</div>
+      <div class="bdy">
+        <p class="bt">前向きだが「具体性」が意思決定の条件 — イニシャルコスト・リソース・打ち手</p>
+        <p class="bd">「具体的な取り組み・体制・コスト・品質チェックに必要なリソースが見えれば現実的。前向きに継続して話したい」（三上氏 01:01〜）。三上氏は次回MTGで論点と回答を持参することを宣言している。</p>
+      </div>
+    </div>
+
+    <div class="hl-p">
+      <p class="hl-pt">次回MTGでFireworkがすべきこと</p>
+      <p class="hl-pd">三上氏の「前向き」を「契約」に変えるには、漠然とした期待感ではなく「体制・コスト・打ち手」の具体案をこちらから出すこと。三上氏が宿題を持ってくる前に、Fireworkが先に「たたき台」を用意して臨む。</p>
+    </div>
+  </div>
+
+  <!-- 02 カルテへの回答 -->
+  <div class="sl">
+    <div class="sn">02 / 06</div>
+    <div class="tg tc">カルテ失敗への正面回答</div>
+    <h2 class="ht">「また止まる」を防ぐ — Fireworkがカルテと根本的に違う理由</h2>
+    <p class="sb">三上氏が語った失敗の3層に一対一で応える。機能説明ではなく「続けられる設計」の約束として伝える。</p>
+
+    <div class="dr">
+      <div class="di">複雑な施策設定が必要で、クイックに動けなかった</div>
+      <div class="da">→</div>
+      <div class="df">Fireworkは設定不要。商品情報を入れるだけでAIが自動でQ&Aを生成・最適化する。「何を出すか」をAIが決めるため、三上氏チームがルール設計に時間を使わない</div>
+    </div>
+    <div class="dr">
+      <div class="di">兼任体制では複雑な運用が続かず、機能が縮退した</div>
+      <div class="da">→</div>
+      <div class="df">「兼任でも回せる」設計を前提にする。Firework側がコンテンツ推奨・改善提案・レポートを月次で提供。三上氏チームの承認だけで前に進む状態を作る</div>
+    </div>
+    <div class="dr">
+      <div class="di">ベンダーから活用事案・他社事例の提案がなく、効果を発揮できなかった</div>
+      <div class="da">→</div>
+      <div class="df">これが最も重要な差分。Fireworkは毎月「こういう使い方をしましょう」という具体提案を持って伴走する。スポーツブランド他社事例も今回MTGで持参する</div>
+    </div>
+
+    <hr class="dv">
+    <div class="hl-t">
+      <p class="hl-tt">次回MTGの冒頭で伝えるべき一言</p>
+      <p class="hl-td">「カルテとゼタが止まった理由、よく分かりました。ベンダーから活用提案がなかったというのが最大の失敗要因だと理解しています。今日はその反省を踏まえて、具体的な打ち手をこちらから持ってきました。」—— この一言で三上氏との信頼距離を一気に縮められる。</p>
+    </div>
+  </div>
+
+  <!-- 03 提案の核心：何をどう始めるか -->
+  <div class="sl">
+    <div class="sn">03 / 06</div>
+    <div class="tg tb">提案の核心</div>
+    <h2 class="ht">スモールスタートで確かめ、拡げていく</h2>
+    <p class="sb">年間契約で始めつつ、最初の対象をシャープに絞ることで三上氏のリスクを最小化する。「小さく始めて大きく育てる」設計を明示する。</p>
+
+    <div class="ph-row">
+      <div class="ph-box" style="background:#E6F1FB20">
+        <p class="ph-label" style="color:#185FA5">スタート（契約初月〜3ヶ月）</p>
+        <p class="ph-title">ランニングシューズ 3〜5 SKU</p>
+        <p class="ph-desc">MAGICSPEED5・ノヴァブラスト・GEL-NIMBUSを対象にAIデジタル接客を設置。既存の商品スペック情報でゼロから動かす。動画は「あれば追加」のオプション。KPIはコンバージョン・滞在時間・インサイト質問ログの3軸で測定。</p>
+      </div>
+      <div class="ph-box" style="background:#E1F5EE20">
+        <p class="ph-label" style="color:#085041">拡張（3〜6ヶ月）</p>
+        <p class="ph-title">比較コンテンツ＋閑散期施策</p>
+        <p class="ph-desc">三上氏が強く求めるシリーズ横並び比較（NIMBUS vs CUMULUS等）をカテゴリーページに展開。閑散期（4〜6月・11〜12月）に向けた「商品理解コンテンツ」として活用。AIが推奨する動画スロットへの素材補充を進める。</p>
+      </div>
+      <div class="ph-box" style="background:#FAEEDA20">
+        <p class="ph-label" style="color:#633806">深化（6ヶ月〜）</p>
+        <p class="ph-title">パーソナライズ・アルペン連携</p>
+        <p class="ph-desc">三上氏が推進中のダイナミックコンテンツ戦略とFireworkのAI接客を統合。ASICS.COMとアルペンオンラインのシンジケーション。インサイトデータをマーケ・リテール・カテゴリーチームへフィードバックするサイクルを確立。</p>
+      </div>
+    </div>
+
+    <div class="hl-c">
+      <p class="hl-ct">三上氏の懸念「動画リソースが足りない」への回答</p>
+      <p class="hl-cd">「全部に動画を入れる必要はない。インサイト分析で"この質問には動画が必要"と判定したものだけを優先する仕組みがある。AI動画制作（数千〜1万円/本）も選択肢。動画はFireworkを始める条件ではなく、走りながら追加するもの。」（田島氏 00:52〜 の内容を踏まえた回答）</p>
+    </div>
+  </div>
+
+  <!-- 04 三上氏の比較ニーズへの回答 -->
+  <div class="sl">
+    <div class="sn">04 / 06</div>
+    <div class="tg tt">比較コンテンツ×AIデジタル接客</div>
+    <h2 class="ht">「NIMBUSとCUMULUSの違いをパッと見せたい」に応える</h2>
+    <p class="sb">三上氏が最も具体的なニーズとして挙げたシリーズ横断比較。Fireworkで実現できる形を示す。</p>
+
+    <div class="g2">
+      <div>
+        <p style="font-size:13px;font-weight:500;color:var(--color-text-secondary);margin:0 0 10px">今のASICS.COMの課題</p>
+        <div class="cd" style="margin-bottom:8px">
+          <p class="cl">課題 01</p>
+          <p class="cv" style="font-size:14px">商品ページをまたいで比較できない</p>
+          <p class="cx">「NIMBUSとCUMULUSどう違う？」をユーザーが自力で調べるしかない。PDP間を行き来して離脱する。On・Hokaのサイトには既に比較機能がある。</p>
+        </div>
+        <div class="cd">
+          <p class="cl">課題 02</p>
+          <p class="cv" style="font-size:14px">閑散期に顧客を引き止めるコンテンツがない</p>
+          <p class="cx">新モデルが少ない4〜6月・11〜12月に売上が落ちる。この時期にお客様がアシックスの知識をつけられる場がない。</p>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:13px;font-weight:500;color:var(--color-text-secondary);margin:0 0 10px">Fireworkで実現できること</p>
+        <div class="cd" style="margin-bottom:8px">
+          <p class="cl">実現 01</p>
+          <p class="cv" style="font-size:14px">AIが複数シリーズを横断して比較回答</p>
+          <p class="cx">「サブ4を目指す初心者にはどちら？」という質問に、MAGICSPEED・ノヴァブラスト・GEL-NIMBUSを並べてAIが比較回答。カテゴリーページに設置することでPDPをまたがなくていい。</p>
+        </div>
+        <div class="cd">
+          <p class="cl">実現 02</p>
+          <p class="cv" style="font-size:14px">閑散期の「学べるコンテンツ」として機能</p>
+          <p class="cx">購買意欲が低い時期でも「アシックスの知識をつけに来る」理由になる。繰り返し訪問を促し、秋のピークシーズンへの購買意欲醸成につながる。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="acc">
+      <p>三上氏が挙げた具体例（00:56〜）：「NIMBUSとCUMULUSの違い」「忍とカヤノの使い分け」「新モデル少ない時期に売上落ちるのをなんとかしたい」—— これらは全てFireworkのAI比較接客が直接応えられるシナリオ。次回MTGでこのユースケースに特化したデモを見せることが最速の信頼獲得。</p>
+    </div>
+  </div>
+
+  <!-- 05 インサイトデータの活用サイクル -->
+  <div class="sl">
+    <div class="sn">05 / 06</div>
+    <div class="tg ta">インサイトデータの価値</div>
+    <h2 class="ht">三上氏が「魅力的」と言ったもの — 対話からインサイトを得るサイクル</h2>
+    <p class="sb">三上氏は00:48〜で「対話からインサイトを得られる点が魅力的」「リテール・マーケ・カテゴリーに繋がるサイクルができる」と発言している。これをFireworkの核心的な価値として位置づける。</p>
+
+    <div class="qt">
+      <p>「対話からインサイトを得られるっていうのはすごく魅力的だなっていうとこがあって、リテールであるとかマーケティングにも共有して、さらにEC・リテール・マーケで引いては大元に戻ってカテゴリーから商品の部分からいうようなとこに繋がってるサイクルができるのかなという風に今見ていた」</p>
+      <small>— 三上 Hiroyuki Mikami / 4月1日MTG 00:48〜</small>
+    </div>
+
+    <div class="g3">
+      <div class="cd">
+        <p class="cl">インサイト活用 01</p>
+        <p class="cv">ECチーム（三上氏）</p>
+        <p class="cx">「どの質問が多いか」「どこで離脱するか」をデータで把握。AIエージェントの通信簿で回答品質を継続改善。三上氏が社内報告に使えるレポートをFireworkが月次提供。</p>
+      </div>
+      <div class="cd">
+        <p class="cl">インサイト活用 02</p>
+        <p class="cv">マーケティング部門</p>
+        <p class="cx">「買わなかった人はこういう不安を持っていた」「こういうお客さんが来たら買ってくれる」という購買意図データをマーケ施策に活用。広告ターゲティングの精度向上。</p>
+      </div>
+      <div class="cd">
+        <p class="cl">インサイト活用 03</p>
+        <p class="cv">リテール・カテゴリー</p>
+        <p class="cx">「棚の前での顧客の思考」が可視化される。アルペン等リテールへのアシックス商品訴求のインプットに。カテゴリーチームへの商品開発・改良フィードバックにも活用可能。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 06 次回MTGのアジェンダ -->
+  <div class="sl">
+    <div class="sn">06 / 06</div>
+    <div class="tg tt">次回MTGの準備</div>
+    <h2 class="ht">4/7（火）または4/9（木）— Firework側の持参物と確認事項</h2>
+    <p class="sb">三上氏は「論点をまとめて回答を用意して次回に臨む」と宣言している。Fireworkはその前に「たたき台」を持って臨み、三上氏が「埋めるだけ」で意思決定できる状態を作る。</p>
+
+    <div class="g2">
+      <div>
+        <p style="font-size:13px;font-weight:500;color:var(--color-text-secondary);margin:0 0 10px">Firework側が準備するもの</p>
+        <div class="st">
+          <div class="nt">1</div>
+          <div class="bdy">
+            <p class="bt">アシックス商品でのライブデモ環境</p>
+            <p class="bd">MAGICSPEED5またはノヴァブラストの情報で動くFireworkデモを事前用意。三上氏に自分で質問を入力してもらう。「動くもの」を見せることがカルテへの疑念を消す最速の手段。</p>
+          </div>
+        </div>
+        <div class="st">
+          <div class="nt">2</div>
+          <div class="bdy">
+            <p class="bt">導入たたき台（1枚）</p>
+            <p class="bd">対象SKU・期間・KPI・Firework担当範囲・アシックス担当範囲・年間費用感を1枚に整理して事前送付。三上氏が社内承認を取りやすい形で資料化する。</p>
+          </div>
+        </div>
+        <div class="st">
+          <div class="nt">3</div>
+          <div class="bdy">
+            <p class="bt">スポーツブランド他社事例</p>
+            <p class="bd">三上氏が「ベンダーから活用事案が来なかった」と語った失敗の教訓を踏まえ、スポルディングなど類似ブランドの事例を三上氏が社内説明に使えるレベルで準備する。</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:13px;font-weight:500;color:var(--color-text-secondary);margin:0 0 10px">三上氏が持参するもの（予測）</p>
+        <div class="st">
+          <div class="nb">A</div>
+          <div class="bdy">
+            <p class="bt">販売目標×販売戦略の整理</p>
+            <p class="bd">閑散期（4〜6月）に何を達成したいか。どのSKUを重点的に押したいか。三上氏の宿題として確認済み（01:01〜）。</p>
+          </div>
+        </div>
+        <div class="st">
+          <div class="nb">B</div>
+          <div class="bdy">
+            <p class="bt">社内ボトルネックの整理</p>
+            <p class="bd">動画の品質チェック（ブランド・マーケの承認フロー）がどこで詰まるか。AI動画が社内基準でOKかどうかの判断。</p>
+          </div>
+        </div>
+        <div class="st">
+          <div class="nb">C</div>
+          <div class="bdy">
+            <p class="bt">リソース・体制の現実</p>
+            <p class="bd">三上氏チームが兼任でどこまでやれるか。Fireworkにアウトソースしたい範囲。PWA移行（4/15）後の実装タイムラインへの影響。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="dv">
+    <div class="hl-t">
+      <p class="hl-tt">重要な背景：ASICS.COMは4月15日にPWA移行を予定</p>
+      <p class="hl-td">三上氏は「Salesforce→PWA移行が4/15」と明言した（00:49〜）。この移行後から実装がスタートする予定。Fireworkのタグ実装タイミングをこのマイルストーンに合わせて計画する必要がある。次回MTGでこの日程を確認し、導入スケジュールを組み立てる。</p>
+    </div>
+  </div>
+
+</div>
